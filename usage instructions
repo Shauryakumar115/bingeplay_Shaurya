@@ -1,0 +1,25 @@
+## How to Use This Project with GitHub
+
+You can easily store this notebook in a GitHub repository to track your work, share it with others, or back it up. Here are the two best ways to do it:
+
+### Option 1: Save Directly from Colab to GitHub (Recommended)
+Google Colab has built-in integration with GitHub:
+1. Click **File** in the top-left menu of this page.
+2. Select **Save a copy in GitHub**.
+3. If prompted, authorize Google Colab to access your GitHub account.
+4. Select your **Repository** and **Branch**.
+5. Customize the commit message and click **OK**.
+
+### Option 2: Manual Upload
+If you prefer to download and upload files manually:
+1. Click **File** > **Download** > **Download .ipynb** to save this notebook to your computer.
+2. Go to your repository on [GitHub](https://github.com/) and click **Add file** > **Upload files**.
+3. Drag and drop your downloaded `.ipynb` file and commit the changes.
+
+### Important: Don't forget your database file!
+Because this notebook depends on the setup script to run, you should also upload the `bingeplay_setup.sql` file to the same GitHub repository. 
+
+* **How someone else (or you) can run it later:**
+  1. Open the notebook in Colab.
+  2. Upload the `bingeplay_setup.sql` file into Colab's file explorer panel (on the left).
+  3. Run all the cells in order from top to bottom!
